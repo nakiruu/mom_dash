@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local kiosk persistence store
+data/
+
+# Environment (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Tooling
+coverage/
+*.log
+npm-debug.log*
